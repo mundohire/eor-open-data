@@ -1,0 +1,12 @@
+id,provider,provider_slug,published_fee,fee_usd_starting,note,stated_coverage,source_name,source_url,checked
+fee-skuad,Skuad (Payoneer Workforce Management),skuad,$199,199,“Starting from” per employee/month.,160+,Skuad (Payoneer Workforce Management) pricing or product page,https://www.skuad.io/pricing,2026-11-18
+fee-remofirst,RemoFirst,remofirst,$199,199,Starting per person/month; FAQ says it may vary by country requirements.,185+,RemoFirst pricing or product page,https://www.remofirst.com/price,2026-11-18
+fee-pebl,Pebl,pebl,$399,399,Per month per employee on the EOR pricing page.,185+,Pebl pricing or product page,https://hellopebl.com/eor-pricing/,2026-11-18
+fee-playroll,Playroll,playroll,$399,399,"Displayed USD figure, described as a monthly fee; 1-month salary refundable deposit.",180+,Playroll pricing or product page,https://www.playroll.com/pricing/employer-of-record,2026-11-18
+fee-multiplier,Multiplier,multiplier,$459–$559,459,Core $459 annual / $499 monthly; Growth $519 / $559; Enterprise custom.,160+,Multiplier pricing or product page,https://www.usemultiplier.com/pricing,2026-11-18
+fee-papaya-global,Papaya Global,papaya-global,$499,499,“Starting from” per employee/month.,180+,Papaya Global pricing or product page,https://www.papayaglobal.com/pricing/,2026-11-18
+fee-deel,Deel,deel,$599,599,"Starting at, per EOR employee per month.",130+,Deel pricing or product page,https://www.deel.com/pricing/,2026-11-18
+fee-g-p,G-P (Globalization Partners),g-p,$599,599,"Starting at, per employee/month; pricing for larger teams on request.",180+,G-P (Globalization Partners) pricing or product page,https://www.globalization-partners.com/pricing/,2026-11-18
+fee-remote,Remote,remote,$599 / $699,599,$599 starting for annual contracts on the pricing page; help center states 699 USD standard monthly price.,90+,Remote pricing or product page,https://remote.com/pricing,2026-11-18
+fee-oyster,Oyster,oyster,$599,599,Per employee/month for annual contracts (2 Dec 2026; USD 699 on 18 Nov 2026); refundable deposit required.,120+,Oyster pricing or product page,https://www.oysterhr.com/pricing,2026-12-02
+fee-rippling,Rippling,rippling,Quote only,,No standalone EOR fee published; platform starts at $8 per employee per month plus a base fee.,115,Rippling pricing or product page,https://www.rippling.com/pricing,2026-11-18

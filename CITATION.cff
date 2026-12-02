@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it using the metadata below."
+type: dataset
+title: "MundoHire EOR Fee and Employer Cost Dataset"
+abstract: >-
+  Statutory minimum wages, employer contributions and thresholds for 33
+  countries, published global employer of record (EOR) starting fees, and a
+  dated tracker of provider country-page figures compared with government
+  sources. Every row has a source URL and the date the source was opened.
+authors:
+  - name: "MundoHire Research Team"
+    website: "https://mundohire.com"
+    email: "hello@mundohire.com"
+version: "2026-12-01"
+date-released: "2026-12-01"
+license: CC-BY-4.0
+url: "https://mundohire.com/eor-employer-cost-dataset"
+repository-code: "https://github.com/mundohire/eor-open-data"
+keywords:
+  - employer of record
+  - global hiring
+  - global payroll
+  - minimum wage
+  - employer contributions
+  - open data
